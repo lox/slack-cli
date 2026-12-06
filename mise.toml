@@ -2,6 +2,7 @@
 go = "1.25.6"
 golangci-lint = "2.8.0"
 svu = "3.3.0"
+goreleaser = "2.20.4"
 
 [tasks.build]
 description = "Build the binary"
@@ -64,7 +65,7 @@ fi
 echo "Releasing $CURRENT -> $NEXT"
 git tag "$NEXT"
 git push origin "$NEXT"
-echo "Tagged and pushed $NEXT — release workflow will run on GitHub."
+echo "Tagged and pushed $NEXT — Buildkite will build and publish the release."
 """
 
 [tasks.install-skill]
